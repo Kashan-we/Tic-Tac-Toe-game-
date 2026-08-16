@@ -2,13 +2,17 @@
 
 A simple and interactive **Tic Tac Toe game** built using **HTML, CSS, and JavaScript**.
 
-##  About the Project
+## 🎮 Live Demo
+
+👉 [Play Tic Tac Toe](https://kashan-we.github.io/Tic-Tac-Toe-game-/)
+
+## 📌 About the Project
 
 This project is a two-player Tic Tac Toe game where players take turns placing **O** and **X** on a 3×3 game board.
 
 The game automatically checks for a winning combination after every move.
 
-##  Features
+## ✨ Features
 
 * Two-player gameplay
 * O and X turn system
@@ -27,7 +31,7 @@ The game automatically checks for a winning combination after every move.
 ## 📁 Project Structure
 
 ```text
-Tic-Tac-Toe/
+Tic-Tac-Toe-game-/
 │
 ├── index.html
 ├── style.css
@@ -57,12 +61,19 @@ While creating this project, I practiced:
 * Winner-checking logic
 * Basic HTML and CSS
 
+## 🚀 Future Improvements
 
+* Display the winner on the webpage
+* Add draw/tie detection
+* Add a score counter
+* Add sound effects
+* Add an AI opponent
 
-##  Author
+## 👨‍💻 Author
 
-**Kashan**
+**Abdul Hayi**
 
 ---
 
 ⭐ If you like this project, consider giving it a star on GitHub!
+
