@@ -4,30 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic Tac Toe</title>
-    <link rel="stylesheet"  href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="msg-container hide">
-        <p id="msg">Winner!</p>
-        <buuton id="new-btn">New Game</buuton>
+    <!-- Winner/Draw Overlay -->
+    <div class="overlay hide" id="overlay">
+        <div class="modal">
+            <div class="modal-icon" id="modal-icon"></div>
+            <p class="modal-msg" id="msg">Winner!</p>
+            <button class="btn btn-primary" id="new-btn">Play Again</button>
+        </div>
     </div>
+
     <main>
-        <h1>Tic Tac Toe game</h1>
-        <div class="container">
-        <div class="game">
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
+        <h1 class="title">Tic <span class="accent">Tac</span> Toe</h1>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <div class="score-card score-x">
+                <span class="score-label">X</span>
+                <span class="score-value" id="score-x">0</span>
+            </div>
+            <div class="score-card score-draw">
+                <span class="score-label">Draw</span>
+                <span class="score-value" id="score-draw">0</span>
+            </div>
+            <div class="score-card score-o">
+                <span class="score-label">O</span>
+                <span class="score-value" id="score-o">0</span>
+            </div>
         </div>
+
+        <!-- Turn Indicator -->
+        <div class="turn-indicator" id="turn-indicator">
+            <span class="turn-marker" id="turn-marker">X</span>'s turn
         </div>
-        <button class="reset-btn">Restart game</button>
+
+        <!-- Game Board -->
+        <div class="board" id="board">
+            <button class="cell" data-index="0" aria-label="Cell 1"></button>
+            <button class="cell" data-index="1" aria-label="Cell 2"></button>
+            <button class="cell" data-index="2" aria-label="Cell 3"></button>
+            <button class="cell" data-index="3" aria-label="Cell 4"></button>
+            <button class="cell" data-index="4" aria-label="Cell 5"></button>
+            <button class="cell" data-index="5" aria-label="Cell 6"></button>
+            <button class="cell" data-index="6" aria-label="Cell 7"></button>
+            <button class="cell" data-index="7" aria-label="Cell 8"></button>
+            <button class="cell" data-index="8" aria-label="Cell 9"></button>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="btn btn-secondary" id="reset-btn">Restart</button>
+            <button class="btn btn-danger" id="reset-scores-btn">Reset Scores</button>
+        </div>
     </main>
+
     <script src="app.js"></script>
 </body>
 </html>
